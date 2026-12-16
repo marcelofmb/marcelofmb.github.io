@@ -70,10 +70,14 @@ p + p { margin-top: .9rem; }
 /* Lists */
 .plain li { padding-block: .3rem; }
 .plain li span { color: var(--muted); }
-.repos span { color: var(--muted); }
+.repos { margin-top: 1.25rem; }
+.repos li { padding-block: .4rem; }
+.repos a { font-weight: 600; }
+.repos span { display: block; color: var(--muted); font-size: .95rem; }
 .defs.compact { gap: .35rem 1.5rem; }
 .defs.compact dd { margin-bottom: 0; }
 .cv-links { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; font-weight: 600; margin-bottom: 1.25rem; }
+.note { margin-top: 1rem; color: var(--muted); font-size: .95rem; }
 
 footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .92rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 1rem; }
 
