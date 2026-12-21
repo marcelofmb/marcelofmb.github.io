@@ -1,126 +1,494 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Marcelo Barbosa | Cybersecurity and Infrastructure Student</title>
-<meta name="description" content="Marcelo Barbosa, BTS Cybersecurity student at Lycée Guillaume Kroll, Luxembourg. Interested in cybersecurity, networking, Linux and infrastructure.">
+<title>Marcelo Barbosa | Cybersecurity &amp; Infrastructure</title>
+<meta name="description" content="Marcelo Barbosa, BTS Cybersecurity student at Lycée Guillaume Kroll, Luxembourg. Building hands-on security tooling, Linux servers, and monitored home lab infrastructure.">
+<meta property="og:title" content="Marcelo Barbosa | Cybersecurity &amp; Infrastructure">
+<meta property="og:description" content="BTS Cybersecurity student in Luxembourg building security monitoring tools, Linux infrastructure, and a three-node Proxmox home lab.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://marcelofmb.github.io/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1016'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%234ec5d4' stroke-opacity='0.45' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%234ec5d4' font-family='ui-monospace,Menlo,Consolas,monospace' font-size='26' font-weight='700'%3EMB%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/style.css">
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved === 'light' || saved === 'dark') {
+        document.documentElement.setAttribute('data-theme', saved);
+      }
+    } catch (e) {}
+  })();
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="page">
 
-<header>
-  <a class="brand" href="#home">Marcelo Barbosa</a>
-  <nav aria-label="Main">
-    <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#interests">Interests</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#work">My work</a></li>
-      <li><a href="#contact">CV and GitHub</a></li>
-    </ul>
-  </nav>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#home">
+      <span class="brand-mark" aria-hidden="true">MB</span>
+      <span>Marcelo Barbosa</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#homelab">Home Lab</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#cv">CV</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-group">
+      <button id="themeToggle" class="theme-btn" type="button" aria-label="Switch to light mode" title="Toggle light / dark theme">
+        <svg id="iconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+        <svg id="iconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none;">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
 </header>
 
 <main id="main">
+  <!-- HERO -->
+  <section id="home" class="hero" aria-labelledby="home-title">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">Cybersecurity &amp; Infrastructure · Luxembourg</p>
+        <h1 id="home-title">Marcelo Barbosa</h1>
+        <p class="hero-role">BTS Cybersecurity student at Lycée Guillaume Kroll building hands-on security tooling, Linux servers, and monitored network environments.</p>
+        <p class="hero-bio">I like to understand how a system works before I try to secure it—setting it up from scratch, breaking it on purpose, and reading the logs to see what happened. All of my lab setups and tools are documented openly on GitHub.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-secondary" href="#cv">Download CV</a>
+          <a class="btn btn-ghost" href="https://github.com/marcelofmb" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.95c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
 
-<section id="home" aria-labelledby="home-title">
-  <h1 id="home-title">Marcelo Barbosa</h1>
-  <p class="role">BTS Cybersecurity student at Lycée Guillaume Kroll, Luxembourg.</p>
-  <p>I am looking to build a career in cybersecurity and infrastructure. I learn by setting systems up myself, in school labs and in a small home lab, and I keep my technical work on GitHub.</p>
-  <p class="links">
-    <a href="https://github.com/marcelofmb">GitHub</a>
-    <a href="#contact">CV</a>
-  </p>
-</section>
+      <aside class="snapshot-card" aria-label="Profile summary">
+        <p class="snapshot-title">Profile Snapshot</p>
+        <dl class="snapshot-list">
+          <div class="snapshot-row">
+            <dt>Program</dt>
+            <dd>BTS Cybersecurity (2026 – Present)</dd>
+          </div>
+          <div class="snapshot-row">
+            <dt>Focus</dt>
+            <dd>Security Monitoring, Networking &amp; Linux Infra</dd>
+          </div>
+          <div class="snapshot-row">
+            <dt>Home Lab</dt>
+            <dd>3× Mini PCs · Proxmox VE · Suricata · Grafana/Loki</dd>
+          </div>
+          <div class="snapshot-row">
+            <dt>Languages</dt>
+            <dd class="lang-inline">
+              <span class="mini-code">PT</span>
+              <span class="mini-code">LB</span>
+              <span class="mini-code">FR</span>
+              <span class="mini-code">EN</span>
+              <span class="mini-code">DE</span>
+            </dd>
+          </div>
+          <div class="snapshot-row">
+            <dt>Availability</dt>
+            <dd>Part-time IT / Cybersecurity &amp; Internships</dd>
+          </div>
+        </dl>
+      </aside>
+    </div>
+  </section>
 
-<section id="about" aria-labelledby="about-title">
-  <h2 id="about-title">About me</h2>
-  <p>I did my secondary education in Luxembourg, where I learned Java and first worked with computers as something to program and build rather than only use. Portuguese is my native language, and I also speak Luxembourgish, English, French and German.</p>
-  <p>I like to understand how a system works before I try to secure it. In practice that means setting it up, changing it, breaking it on purpose and then reading the logs to see what happened. At home I run a small lab of three mini PCs and a managed switch for exactly that. At school I work through labs on Linux, Windows Server and Active Directory, and networking.</p>
-  <p>I am a student, and I am building these skills step by step. I document what I do and keep it on GitHub so that it can be checked.</p>
-</section>
+  <!-- FEATURED PROJECTS -->
+  <section id="projects" aria-labelledby="projects-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Selected Work</p>
+          <h2 id="projects-title">Projects &amp; Security Tooling</h2>
+          <p class="section-lead">Open-source repositories with full configurations, architecture notes, and reproducible lab setups.</p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <button class="filter-btn is-active" type="button" data-filter="all">All (4)</button>
+          <button class="filter-btn" type="button" data-filter="tooling">Security Tooling</button>
+          <button class="filter-btn" type="button" data-filter="infra">Infrastructure</button>
+          <button class="filter-btn" type="button" data-filter="labs">Labs</button>
+        </div>
+      </div>
 
-<section id="interests" aria-labelledby="interests-title">
-  <h2 id="interests-title">Areas of interest</h2>
-  <dl class="defs">
-    <dt>Cybersecurity</dt>
-    <dd>How attacks work and how layered defenses stop them. I practise with intrusion detection, SSH auditing and a deliberately vulnerable web application.</dd>
-    <dt>Networking</dt>
-    <dd>How traffic moves between devices, and how to watch and limit it. I study it through CCNA coursework and by monitoring my own network.</dd>
-    <dt>Linux and system administration</dt>
-    <dd>Administering Ubuntu Server: users and permissions, SSH, services and Bash scripts that automate routine tasks.</dd>
-    <dt>Cloud computing and infrastructure</dt>
-    <dd>Virtual machines, containers and directory services, and how they fit together to run an organisation's systems.</dd>
-  </dl>
-</section>
+      <div class="projects-grid">
+        <article class="project-card" data-category="tooling infra">
+          <div class="project-top">
+            <div>
+              <p class="project-category">Security Monitoring</p>
+              <h3 class="project-title"><a href="https://github.com/marcelofmb/LabWatch" target="_blank" rel="noopener noreferrer">LabWatch</a></h3>
+            </div>
+            <a class="project-ext" href="https://github.com/marcelofmb/LabWatch" target="_blank" rel="noopener noreferrer" aria-label="Open LabWatch on GitHub">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </div>
+          <p class="project-desc">Self-hosted Home Lab &amp; Linux Security Monitoring Dashboard paired with a standalone zero-dependency Python 3 telemetry collector.</p>
+          <ul class="project-highlights">
+            <li>Tracks failed SSH logins, UFW firewall blocks, and live alert triage</li>
+            <li>Detects unexpected listening port drift and privileged Docker containers</li>
+            <li>Includes a JSON ingestion API and built-in traffic simulator</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag">TypeScript</span>
+            <span class="tag">Next.js</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">Python</span>
+            <span class="tag">Docker</span>
+          </div>
+        </article>
 
-<section id="skills" aria-labelledby="skills-title">
-  <h2 id="skills-title">Technical skills</h2>
-  <dl class="defs compact">
-    <dt>Operating systems</dt>
-    <dd>Ubuntu Server, Kali Linux, Windows Server</dd>
-    <dt>Networking</dt>
-    <dd>Network fundamentals (CCNA coursework), switch configuration basics</dd>
-    <dt>Cybersecurity</dt>
-    <dd>Defense in depth, Suricata, SSH auditing, OWASP Juice Shop, CVE analysis</dd>
-    <dt>Virtualization and containers</dt>
-    <dd>Proxmox VE, Docker, Docker Compose</dd>
-    <dt>Programming and scripting</dt>
-    <dd>Python, Java, Bash, PowerShell, MariaDB</dd>
-    <dt>Infrastructure and monitoring</dt>
-    <dd>Active Directory, Group Policy, Grafana, Loki, Promtail</dd>
-  </dl>
-</section>
+        <article class="project-card" data-category="tooling">
+          <div class="project-top">
+            <div>
+              <p class="project-category">Baseline Auditing</p>
+              <h3 class="project-title"><a href="https://github.com/marcelofmb/Windows-Hardening-Drift-Auditor" target="_blank" rel="noopener noreferrer">Windows Hardening &amp; Drift Auditor</a></h3>
+            </div>
+            <a class="project-ext" href="https://github.com/marcelofmb/Windows-Hardening-Drift-Auditor" target="_blank" rel="noopener noreferrer" aria-label="Open Windows Hardening &amp; Drift Auditor on GitHub">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </div>
+          <p class="project-desc">Modular Windows 11 security baseline auditing and configuration drift detection tool built for a BTS Cybersecurity project.</p>
+          <ul class="project-highlights">
+            <li>Strictly read-only PowerShell collector separating inspection from remediation</li>
+            <li>Detects security regressions and drift against saved JSON baselines</li>
+            <li>Generates XSS-safe, offline self-contained HTML reports with Jinja2</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">PowerShell</span>
+            <span class="tag">Jinja2</span>
+            <span class="tag">Windows 11</span>
+          </div>
+        </article>
 
-<section id="education" aria-labelledby="education-title">
-  <h2 id="education-title">Education and experience</h2>
-  <ul class="plain">
-    <li><strong>BTS Cybersecurity</strong><br><span>Lycée Guillaume Kroll, Esch-sur-Alzette. Ongoing (2026 – present).</span></li>
-    <li><strong>Work-experience placement at CTIE</strong><br><span>24 February 2025 – 28 February 2025.</span></li>
-    <li><strong>General secondary school diploma – 1GIN</strong><br><span>Lycée Guillaume Kroll, Esch-sur-Alzette.</span></li>
-  </ul>
-</section>
+        <article class="project-card" data-category="infra">
+          <div class="project-top">
+            <div>
+              <p class="project-category">Infrastructure</p>
+              <h3 class="project-title"><a href="https://github.com/marcelofmb/HomeLAB" target="_blank" rel="noopener noreferrer">HomeLAB</a></h3>
+            </div>
+            <a class="project-ext" href="https://github.com/marcelofmb/HomeLAB" target="_blank" rel="noopener noreferrer" aria-label="Open HomeLAB on GitHub">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </div>
+          <p class="project-desc">Architecture, configurations, and documentation for a three-node mini PC and managed switch home lab used for infrastructure and security practice.</p>
+          <ul class="project-highlights">
+            <li>Proxmox VE virtualization, Docker Compose stacks, and VLAN experimentation</li>
+            <li>Centralized log aggregation and IDS monitoring with Suricata, Grafana &amp; Loki</li>
+            <li>Reproducible setup notes for Linux &amp; Windows Server administration</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag">Proxmox VE</span>
+            <span class="tag">Suricata</span>
+            <span class="tag">Grafana / Loki</span>
+            <span class="tag">Networking</span>
+          </div>
+        </article>
 
-<section id="work" aria-labelledby="work-title">
-  <h2 id="work-title">My work on GitHub</h2>
-  <p>My technical projects, home lab documentation and experiments are on GitHub, with configurations, screenshots and explanations.</p>
-  <p>The home lab is three mini PCs and a managed switch, used with Proxmox VE, Docker, Suricata, Grafana and Loki.</p>
-  <ul class="plain repos">
-    <li>
-      <a href="https://github.com/marcelofmb/HomeLAB">HomeLAB</a>
-      <span>Documentation and setup for my three-node mini PC home lab with Proxmox VE, Docker, networking and security monitoring.</span>
-    </li>
-    <li>
-      <a href="https://github.com/marcelofmb/authentication-security-lab">authentication-security-lab</a>
-      <span>Authentication and password security testing lab using Kali Linux and Ubuntu Server, with SSH auditing and auth log analysis scripts.</span>
-    </li>
-  </ul>
-  <p class="links"><a href="https://github.com/marcelofmb">View my GitHub profile</a></p>
-</section>
+        <article class="project-card" data-category="labs tooling">
+          <div class="project-top">
+            <div>
+              <p class="project-category">Offensive &amp; Defensive Lab</p>
+              <h3 class="project-title"><a href="https://github.com/marcelofmb/authentication-security-lab" target="_blank" rel="noopener noreferrer">Authentication Security Lab</a></h3>
+            </div>
+            <a class="project-ext" href="https://github.com/marcelofmb/authentication-security-lab" target="_blank" rel="noopener noreferrer" aria-label="Open Authentication Security Lab on GitHub">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </div>
+          <p class="project-desc">Controlled authentication and password security testing environment using Kali Linux and Ubuntu Server with custom auditing scripts.</p>
+          <ul class="project-highlights">
+            <li>Automated SSH daemon configuration auditor in Bash</li>
+            <li>Python password policy auditor and <code>/var/log/auth.log</code> analyzer</li>
+            <li>Documents attack behavior alongside concrete hardening fixes</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag">Kali Linux</span>
+            <span class="tag">Ubuntu Server</span>
+            <span class="tag">Python</span>
+            <span class="tag">Bash</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-<section id="contact" aria-labelledby="contact-title">
-  <h2 id="contact-title">CV and GitHub</h2>
-  <p class="cv-links">
-    <a href="assets/cv/CV_Marcelo_Barbosa_EN.pdf">CV in English (PDF)</a>
-    <a href="assets/cv/CV_Marcelo_Barbosa_FR.pdf">CV en français (PDF)</a>
-  </p>
-  <ul class="plain">
-    <li><a href="https://github.com/marcelofmb">GitHub — github.com/marcelofmb</a></li>
-  </ul>
-  <p class="note">Personal contact details are omitted from this public portfolio and CV for privacy and are available upon request.</p>
-</section>
+  <!-- HOME LAB ARCHITECTURE -->
+  <section id="homelab" aria-labelledby="homelab-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Hands-On Environment</p>
+          <h2 id="homelab-title">Home Lab Architecture</h2>
+          <p class="section-lead">A compact three-node environment where I practice system administration, network segmentation, and defensive monitoring end to end.</p>
+        </div>
+      </div>
 
+      <div class="lab-grid">
+        <div class="lab-tier">
+          <p class="tier-num">01 / COMPUTE &amp; NETWORK</p>
+          <h3>Virtualization &amp; Switching</h3>
+          <p>Three mini PCs running Proxmox VE behind a managed switch for practicing VLANs, firewall rules, and traffic isolation.</p>
+        </div>
+        <div class="lab-tier">
+          <p class="tier-num">02 / SYSTEMS &amp; WORKLOADS</p>
+          <h3>Linux, Windows &amp; Containers</h3>
+          <p>Ubuntu Server, Windows Server with Active Directory &amp; GPO, Docker Compose services, and deliberately vulnerable targets like OWASP Juice Shop.</p>
+        </div>
+        <div class="lab-tier">
+          <p class="tier-num">03 / DETECTION &amp; LOGS</p>
+          <h3>Monitoring &amp; Telemetry</h3>
+          <p>Suricata IDS paired with Grafana, Loki, Promtail, and LabWatch to inspect auth logs, firewall blocks, and port drift in real time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNICAL SKILLS -->
+  <section id="skills" aria-labelledby="skills-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Capabilities</p>
+          <h2 id="skills-title">Technical Skills</h2>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Cybersecurity</h3>
+          <div class="skill-pills">
+            <span class="skill-pill">Defense in Depth</span>
+            <span class="skill-pill">Suricata IDS</span>
+            <span class="skill-pill">SSH Auditing</span>
+            <span class="skill-pill">OWASP Juice Shop</span>
+            <span class="skill-pill">CVE Analysis</span>
+            <span class="skill-pill">Baseline &amp; Drift Auditing</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Networking</h3>
+          <div class="skill-pills">
+            <span class="skill-pill">Network Fundamentals</span>
+            <span class="skill-pill">Switch Configuration</span>
+            <span class="skill-pill">VLAN Basics</span>
+            <span class="skill-pill">UFW / Firewalling</span>
+            <span class="skill-pill">Traffic Monitoring</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Operating Systems</h3>
+          <div class="skill-pills">
+            <span class="skill-pill">Ubuntu Server</span>
+            <span class="skill-pill">Kali Linux</span>
+            <span class="skill-pill">Windows Server</span>
+            <span class="skill-pill">Windows 11 Hardening</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Virtualization &amp; Containers</h3>
+          <div class="skill-pills">
+            <span class="skill-pill">Proxmox VE</span>
+            <span class="skill-pill">Docker</span>
+            <span class="skill-pill">Docker Compose</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Programming &amp; Scripting</h3>
+          <div class="skill-pills">
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">PowerShell</span>
+            <span class="skill-pill">Bash</span>
+            <span class="skill-pill">TypeScript</span>
+            <span class="skill-pill">Java</span>
+            <span class="skill-pill">SQL / MariaDB</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Infrastructure &amp; Monitoring</h3>
+          <div class="skill-pills">
+            <span class="skill-pill">Active Directory</span>
+            <span class="skill-pill">Group Policy</span>
+            <span class="skill-pill">Grafana</span>
+            <span class="skill-pill">Loki &amp; Promtail</span>
+            <span class="skill-pill">SQLite</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION, EXPERIENCE & LANGUAGES -->
+  <section id="experience" aria-labelledby="experience-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Background</p>
+          <h2 id="experience-title">Education, Experience &amp; Languages</h2>
+        </div>
+      </div>
+
+      <div class="exp-layout">
+        <ol class="timeline">
+          <li class="timeline-item">
+            <p class="timeline-date">2026 – Present</p>
+            <h3>BTS Cybersecurity</h3>
+            <p class="timeline-place">Lycée Guillaume Kroll · Esch-sur-Alzette, Luxembourg</p>
+            <p class="timeline-desc">Hands-on labs in computer networking, Linux &amp; Windows Server administration, Active Directory, Kali Linux, and CVE vulnerability analysis.</p>
+          </li>
+
+          <li class="timeline-item">
+            <p class="timeline-date">24 Feb 2025 – 28 Feb 2025</p>
+            <h3>Work-Experience Placement</h3>
+            <p class="timeline-place">CTIE — Centre des technologies de l'information de l'État</p>
+            <p class="timeline-desc">Short work-experience placement at Luxembourg's public-sector IT agency.</p>
+          </li>
+
+          <li class="timeline-item">
+            <p class="timeline-date">Secondary Education</p>
+            <h3>General Secondary School Diploma — 1GIN</h3>
+            <p class="timeline-place">Lycée Guillaume Kroll · Esch-sur-Alzette, Luxembourg</p>
+            <p class="timeline-desc">Built programming fundamentals in Java and first worked with computers as systems to program, troubleshoot, and build.</p>
+          </li>
+        </ol>
+
+        <div class="side-stack">
+          <div class="side-card">
+            <h3>Languages</h3>
+            <div class="lang-list">
+              <div class="lang-item">
+                <div class="lang-meta"><span class="lang-name">Portuguese</span><span class="lang-level">Native</span></div>
+                <div class="lang-bar"><div class="lang-fill" style="width:100%"></div></div>
+              </div>
+              <div class="lang-item">
+                <div class="lang-meta"><span class="lang-name">Luxembourgish</span><span class="lang-level">Fluent</span></div>
+                <div class="lang-bar"><div class="lang-fill" style="width:92%"></div></div>
+              </div>
+              <div class="lang-item">
+                <div class="lang-meta"><span class="lang-name">French</span><span class="lang-level">B2 · Good</span></div>
+                <div class="lang-bar"><div class="lang-fill" style="width:78%"></div></div>
+              </div>
+              <div class="lang-item">
+                <div class="lang-meta"><span class="lang-name">English</span><span class="lang-level">B2 · Good</span></div>
+                <div class="lang-bar"><div class="lang-fill" style="width:78%"></div></div>
+              </div>
+              <div class="lang-item">
+                <div class="lang-meta"><span class="lang-name">German</span><span class="lang-level">B1 · Intermediate</span></div>
+                <div class="lang-bar"><div class="lang-fill" style="width:62%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="side-card">
+            <h3>How I Work</h3>
+            <p>I am a student building these skills step by step. Rather than relying only on theory, I set systems up myself, test how they behave under change, and document every lab on GitHub so my work can be inspected directly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CV & GITHUB CTA -->
+  <section id="cv" aria-labelledby="cv-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <p class="eyebrow">Resume &amp; Profiles</p>
+          <h2 id="cv-title">Curriculum Vitae &amp; GitHub</h2>
+          <p class="section-lead">Download my CV in English or French, or browse my full code and lab documentation on GitHub.</p>
+          <p class="privacy-note">Personal contact details are omitted from this public portfolio and CV for privacy and are available upon request.</p>
+        </div>
+
+        <div class="cta-actions">
+          <div class="cta-row">
+            <a class="btn btn-primary" href="assets/cv/CV_Marcelo_Barbosa_EN.pdf" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              CV in English (PDF)
+            </a>
+            <a class="btn btn-secondary" href="assets/cv/CV_Marcelo_Barbosa_FR.pdf" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              CV en français (PDF)
+            </a>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-secondary btn-full" href="https://github.com/marcelofmb" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.95c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              github.com/marcelofmb
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
-  <span>© 2026 Marcelo Barbosa</span>
-  <a href="#home">Back to top</a>
+  <div class="container footer-inner">
+    <span>© 2026 Marcelo Barbosa · Luxembourg</span>
+    <div class="footer-links">
+      <a href="archive/v1/">v1 Archive</a>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </div>
 </footer>
 
-</div>
+<script>
+  (function () {
+    const root = document.documentElement;
+    const btn = document.getElementById('themeToggle');
+    const sun = document.getElementById('iconSun');
+    const moon = document.getElementById('iconMoon');
+
+    function syncIcons(theme) {
+      const isDark = theme === 'dark';
+      sun.style.display = isDark ? 'block' : 'none';
+      moon.style.display = isDark ? 'none' : 'block';
+      btn.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
+    }
+
+    syncIcons(root.getAttribute('data-theme') || 'dark');
+
+    btn.addEventListener('click', function () {
+      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      syncIcons(next);
+    });
+
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.project-card');
+
+    filterBtns.forEach(function (button) {
+      button.addEventListener('click', function () {
+        const filter = button.getAttribute('data-filter');
+        filterBtns.forEach(function (b) { b.classList.toggle('is-active', b === button); });
+        cards.forEach(function (card) {
+          const cats = (card.getAttribute('data-category') || '').split(' ');
+          const match = filter === 'all' || cats.includes(filter);
+          card.classList.toggle('is-hidden', !match);
+        });
+      });
+    });
+  })();
+</script>
 </body>
 </html>
