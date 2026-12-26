@@ -119,7 +119,7 @@
           <p class="section-lead">Open-source repositories with full configurations, architecture notes, and reproducible lab setups.</p>
         </div>
         <div class="filter-bar" role="group" aria-label="Filter projects">
-          <button class="filter-btn is-active" type="button" data-filter="all">All (4)</button>
+          <button class="filter-btn is-active" type="button" data-filter="all">All (5)</button>
           <button class="filter-btn" type="button" data-filter="tooling">Security Tooling</button>
           <button class="filter-btn" type="button" data-filter="infra">Infrastructure</button>
           <button class="filter-btn" type="button" data-filter="labs">Labs</button>
@@ -173,6 +173,31 @@
             <span class="tag">PowerShell</span>
             <span class="tag">Jinja2</span>
             <span class="tag">Windows 11</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="tooling infra">
+          <div class="project-top">
+            <div>
+              <p class="project-category">Container Security &amp; Self-Hosting</p>
+              <h3 class="project-title"><a href="https://github.com/marcelofmb/hytale-control" target="_blank" rel="noopener noreferrer">Hytale Control</a></h3>
+            </div>
+            <a class="project-ext" href="https://github.com/marcelofmb/hytale-control" target="_blank" rel="noopener noreferrer" aria-label="Open Hytale Control on GitHub">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </div>
+          <p class="project-desc">Hardened Docker web control panel for self-hosting a Hytale dedicated server on CasaOS with a least-privilege Tailscale sidecar.</p>
+          <ul class="project-highlights">
+            <li>Runs non-root (UID 1000) with <code>cap_drop: ALL</code> and zero <code>docker.sock</code> mount</li>
+            <li>Argon2id auth, signed HttpOnly sessions, live WebSocket console, and file/backup manager</li>
+            <li>Tailscale sidecar ACL grants isolate shared players strictly to <code>udp:5520</code></li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Tailscale</span>
+            <span class="tag">Security</span>
           </div>
         </article>
 
